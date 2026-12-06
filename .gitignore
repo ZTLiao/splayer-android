@@ -22,8 +22,8 @@ keystore.properties
 *.keystore
 signing/
 
-# 临时截图 / 调试产物 / 外部素材
-screens/
+# 临时截图 / 调试产物 / 外部素材（仅根目录，勿误伤 ui/screens 源码目录）
+/screens/
 generated-images/
 *.log
 *.tmp
