@@ -1,0 +1,2 @@
+-keep class com.splayer.android.data.model.** { *; }
+-keep class com.google.gson.** { *; }

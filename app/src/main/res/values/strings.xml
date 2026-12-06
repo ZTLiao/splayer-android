@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SPlayer</string>
+    <string name="widget_description">桌面歌词与播放控制</string>
+    <string name="widget_cover">专辑封面</string>
+    <string name="widget_prev">上一首</string>
+    <string name="widget_next">下一首</string>
+    <string name="widget_play">播放或暂停</string>
+</resources>

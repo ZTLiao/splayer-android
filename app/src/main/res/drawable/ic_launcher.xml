@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- 主题色圆盘 -->
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M13,112 A87,87 0 1,0 187,112 A87,87 0 1,0 13,112 Z" />
+    <!-- 音符旗帜与符干 -->
+    <path
+        android:fillColor="#C9B3FF"
+        android:pathData="M114,8 H148 A14,14 0 0,1 162,22 V32 A14,14 0 0,1 148,46 H135 V114 H114 Z" />
+    <!-- 符头 -->
+    <path
+        android:fillColor="#C9B3FF"
+        android:pathData="M64,114 A36,36 0 1,0 136,114 A36,36 0 1,0 64,114 Z" />
+    <!-- 符头中心孔，透出主题色 -->
+    <path
+        android:fillColor="#7C4DFF"
+        android:pathData="M86,114 A14,14 0 1,0 114,114 A14,14 0 1,0 86,114 Z" />
+</vector>
