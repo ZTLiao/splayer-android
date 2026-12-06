@@ -648,7 +648,7 @@
 - 关闭 `force_tv` 后手机端复测：无紫色框、卡片尺寸正常、无崩溃。
 - logcat 全程无 `FATAL EXCEPTION` / `ANR in com.splayer`。
 - 编译：`compileDebugKotlin` + `testDebugUnitTest`（31 用例）+ `assembleDebug` + `assembleRelease` 全绿。
-- 交付：`compileDebugKotlin` + `testDebugUnitTest`（31 用例）+ `assembleDebug` + `assembleRelease` 全绿；Release MD5 `73cab7b75b6ee094b32eddeefd41f9b0`，签名证书 SHA-256 不变。
+- 交付：`compileDebugKotlin` + `testDebugUnitTest`（31 用例）+ `assembleDebug` + `assembleRelease` 全绿；最终交付包 MD5 `7c6bf7829d81e8d78a77616418a14017`，SHA-256 `f138fb4ee188335f72eddcb4c91fdfc2328454b6b43b675b4051439bfe6a8a22`，签名证书 SHA-256 不变。
 
 ---
 

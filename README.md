@@ -128,7 +128,7 @@ Release 包（需先配置签名，见下）：
 
 签名配置：复制 `keystore.properties.example` 为 `keystore.properties`，填入你自己的 keystore 路径与密码；密钥文件放在 `keystore/` 下。两者均已被 `.gitignore` 排除，**不会提交到仓库，请务必自行备份**，否则无法用同一签名更新已安装用户。未配置时仍可构建出未签名的 release 包。
 
-> 历史交付包（不入库）：`dist/SPlayer-Android-1.0.0-release.apk`，MD5 `7c6bf7829d81e8d78a77616418a14017`，签名证书 SHA-256 `fe3baf7523dad43434c83f6080982436d89e265096c68d79d81606b1253580e8`。
+> v1.0.0 正式包已在 [GitHub Releases](https://github.com/ZTLiao/splayer-android/releases) 发布，APK 本身不入库。校验：MD5 `7c6bf7829d81e8d78a77616418a14017`，SHA-256 `f138fb4ee188335f72eddcb4c91fdfc2328454b6b43b675b4051439bfe6a8a22`，签名证书 SHA-256 `fe3baf7523dad43434c83f6080982436d89e265096c68d79d81606b1253580e8`。
 
 验证签名：
 
